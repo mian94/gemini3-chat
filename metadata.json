@@ -1,0 +1,8 @@
+{
+  "name": "DoodleChat GenZ",
+  "description": "A chaotic, hand-drawn style real-time chat app featuring AI conversations, file sharing, and group chats. Built for the Z-generation aesthetic.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
